@@ -1,1 +1,2 @@
-Welcome to the batocera.linux wiki!
+* English Wiki
+* Português do Brasil Wiki
